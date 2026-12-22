@@ -395,5 +395,17 @@
       "predictions"
     ],
     "category": "garage"
+  },
+  {
+    "slug": "crc-split",
+    "name": "CRC Split",
+    "logo": "https://chenyiheng162-byte.github.io/crc-split/logo.svg",
+    "url": "https://chenyiheng162-byte.github.io/crc-split/",
+    "description": "Split a bill in CRC and see who paid, verified on chain.",
+    "tags": [
+      "payments",
+      "tools"
+    ],
+    "category": "garage"
   }
 ]
