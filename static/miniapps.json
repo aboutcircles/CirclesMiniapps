@@ -395,5 +395,18 @@
       "predictions"
     ],
     "category": "garage"
+  },
+  {
+    "slug": "showup",
+    "name": "ShowUp",
+    "logo": "https://chenyiheng162-byte.github.io/showup/logo.svg",
+    "url": "https://chenyiheng162-byte.github.io/showup/",
+    "description": "RSVP deposits and tickets in CRC. Guests pay to reserve, you scan their QR at the door and send the deposit back. No backend.",
+    "tags": [
+      "events",
+      "tickets",
+      "community"
+    ],
+    "category": "garage"
   }
 ]
