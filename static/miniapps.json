@@ -395,5 +395,18 @@
       "predictions"
     ],
     "category": "garage"
+  },
+  {
+    "slug": "tillbook",
+    "name": "Tillbook",
+    "logo": "https://chenyiheng162-byte.github.io/tillbook/logo.svg",
+    "url": "https://chenyiheng162-byte.github.io/tillbook/",
+    "description": "Monthly statements for shops and groups that take CRC: who paid, who still owes, demurrage and a CSV that adds up. Read-only.",
+    "tags": [
+      "tools",
+      "payments",
+      "accounting"
+    ],
+    "category": "garage"
   }
 ]
